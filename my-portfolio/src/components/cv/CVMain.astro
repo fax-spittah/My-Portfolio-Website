@@ -5,14 +5,14 @@ import cvData from "../../data/cv.json";
 
 const education = cvData.cvMainSide.education;
 const professionalExperience = cvData.cvMainSide.professionalExperience;
-const projects = cvData.cvMainSide.projects;
-const otherExperiences = cvData.cvMainSide.otherExperience;
+// const projects = cvData.cvMainSide.projects;
+// const otherExperiences = cvData.cvMainSide.otherExperience;
 ---
 
 <div class="main-container md:max-w-[70%] flex flex-col gap-4 p-5">
   <div class="h-[85%] flex flex-col gap-4">
     <div>
-      <IconTextAlign iconName="graduate-cap" text="EDUCATION" section="title" />
+      <IconTextAlign iconName="graduate-cap" text="ÉDUCATION" section="title" />
 
       <hr class="print:text-gray-900" />
       <CVItem
@@ -26,7 +26,7 @@ const otherExperiences = cvData.cvMainSide.otherExperience;
     <div>
       <IconTextAlign
         iconName="work-case"
-        text="PROFESSIONAL EXPERIENCE"
+        text="EXPÉRIENCE PROFESSIONNELLE"
         section="title"
       />
 
@@ -43,27 +43,27 @@ const otherExperiences = cvData.cvMainSide.otherExperience;
           ))
         }
 
-        <p
+        <!-- <p
           class="md:text-lg mt-4 sm:text-base font-semibold text-gray-900 dark:text-white print:text-gray-900"
         >
           Other Work Experience
         </p>
         <p class="text-sm text-gray-700 dark:text-gray-300 print:text-gray-700">
           <i>Student Jobs</i>
-        </p>
+        </p> -->
 
-        <ul
+        <!-- <ul
           class="list-disc ml-5 text-sm text-gray-900 dark:text-white print:text-gray-900"
         >
           {otherExperiences.map((job) => <li>{job}</li>)}
-        </ul>
+        </ul> -->
       </div>
-      <div>
+      <!-- <div>
         <IconTextAlign iconName="tool" text="PROJECTS" section="title" />
 
         <hr class="print:text-gray-900" />
-      </div>
-      <div class="flex flex-col gap-4">
+      </div> -->
+      <!-- <div class="flex flex-col gap-4">
         {
           projects.map((project) => (
             <CVItem
@@ -74,7 +74,7 @@ const otherExperiences = cvData.cvMainSide.otherExperience;
             />
           ))
         }
-      </div>
+      </div> -->
     </div>
   </div>
 </div>

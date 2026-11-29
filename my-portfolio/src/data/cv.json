@@ -1,111 +1,93 @@
 {
   "cvHeader": {
     "fullNameAllCaps": "EDISON NYINGCHUO KISEH",
-    "title": "Full Stack Developer",
-    "shortDescription": "Junior Full Stack Developer with hands-on experience building production-ready web applications using React, Angular, TypeScript, and C# .NET. Completed a full-stack internship at Avanade, working on a real-time Azure-hosted support platform. Proficient in Front and Back-end development, Agile teamwork, and cleancode practices. Actively seeking a graduate/junior software engineering role with opportunities for growth and learning."
+    "title": "Collaborateur en magasin | Réassort, caisse et service client",
+    "shortDescription": "Candidat motivé, dynamique et polyvalent, avec une expérience dans le commerce de détail chez Brico et Delhaize. Compétent en service client, encaissement, réassort et mise en rayon. Fiable, organisé et doté d'un bon esprit d'équipe, je m'adapte facilement aux environnements dynamiques."
   },
-
   "cvLeftSide": {
     "skills": {
-      "programmingLanguages": [
-        { "name": "C", "proficiency": "Intermediate" },
-        { "name": "C++", "proficiency": "Intermediate" },
-        { "name": "C#", "proficiency": "Advanced" },
-        { "name": "Python", "proficiency": "Advanced" },
-        { "name": "HTML/CSS", "proficiency": "Advanced" },
-        { "name": "SQL", "proficiency": "Advanced" },
-        { "name": "PHP", "proficiency": "Intermediate" },
-        { "name": "JavaScript", "proficiency": "Intermediate" },
-        { "name": "TypeScript", "proficiency": "Advanced" },
-        { "name": "Kotlin", "proficiency": "Intermediate" },
-        { "name": "XML (XSD, XSLT, DTD)", "proficiency": "Intermediate" }
-      ],
-
-      "frameworksAndLibraries": [
-        { "name": ".NET, WPF, MAUI", "proficiency": "Advanced" },
-        { "name": "React", "proficiency": "Advanced" },
-        { "name": "Angular", "proficiency": "Advanced" },
-        { "name": "Laravel", "proficiency": "Beginner" },
-        { "name": "Astro.js", "proficiency": "Intermediate" },
-        { "name": "Next.js", "proficiency": "Intermediate" },
-        { "name": "Tailwind CSS", "proficiency": "Intermediate" },
-        { "name": "JQuery", "proficiency": "Intermediate" },
-        { "name": "Ionic", "proficiency": "Intermediate" },
-        { "name": "Electron", "proficiency": "Intermediate" }
-      ],
-
-      "toolsAndPlatforms": [
-        { "name": "Git", "proficiency": "Advanced" },
-        { "name": "GitHub", "proficiency": "Advanced" },
-        { "name": "Docker", "proficiency": "Intermediate" },
-        { "name": "Azure", "proficiency": "Beginner" },
-        { "name": "Linux", "proficiency": "Intermediate" }
-      ],
-
       "softSkills": [
-        "Teamwork",
-        "Good Communication",
-        "Problem-solving",
-        "Adaptability",
-        "Cool-headed"
+        "Orientation client",
+        "Travail d'équipe",
+        "Communication",
+        "Dynamisme",
+        "Adaptabilité",
+        "Souriant et amical"
       ],
-
+      "practicalSkills": [
+        "Accueil et assistance des clients",
+        "Conseil et orientation des clients",
+        "Encaissement et gestion des paiements",
+        "Réassort des rayons",
+        "Mise en rayon et présentation des produits",
+        "Rangement et organisation du magasin",
+        "Gestion des ventes",
+        "Respect des règles d'hygiène et de propreté",
+        "Travail en équipe pendant les périodes de forte affluence"
+      ],
       "spokenLanguages": [
-        { "name": "Kom (Dialect)", "proficiency": "Native" },
-        { "name": "English", "proficiency": "Native" },
-        { "name": "French", "proficiency": "Bilingual (C2)" },
-        { "name": "Dutch", "proficiency": "Elementary (A2)" }
+        {
+          "name": "Anglais",
+          "proficiency": "Natif"
+        },
+        {
+          "name": "Français",
+          "proficiency": "Bilingue (C2)"
+        },
+        {
+          "name": "Néerlandais",
+          "proficiency": "Élémentaire (B1)"
+        }
       ]
     }
   },
-
   "cvMainSide": {
-    "education": {
-      "name": "Bachelor's in Electronics-ICT - Major ICT",
-      "date": "2022 - 2025",
-      "universityName": "Thomas More University of Applied Sciences",
-      "description": [
-        "Graduated with a cum laude (GPA: 3.7) distinction.",
-        "Honors: Received the Willy Asselman award for the best bachelor thesis of Electronics-ICT."
-      ]
-    },
-
     "professionalExperience": [
       {
-        "jobTitle": "Full Stack Developer Intern",
-        "companyName": "Avanade",
-        "date": "Feb 2025 - Jun 2025",
+        "jobTitle": "Étudiant caissier, puis employé sous CDD",
+        "companyName": "Brico",
+        "date": "Juillet 2025 - Octobre 2026",
         "responsibilities": [
-          "Developed a real-time support chat platform with React & Next.js for the frontend, and C# .NET for the backend, hosted on Azure.",
-          "Integrated Azure Communication Services to enable duplex messaging and multi-agent support.",
-          "Collaborated in Agile teams, improving sprint delivery efficiency.",
-          "Developed a resuable component library using Rollup.js to encourage code reusability across the different parts of the system."
+          "Début en contrat étudiant, puis passage en CDD après deux mois.",
+          "Accueil, conseil et assistance des clients dans le magasin.",
+          "Encaissement des achats et gestion des paiements en espèces et par carte.",
+          "Contribution à la satisfaction des clients grâce à un service accueillant et efficace."
+        ]
+      },
+      {
+        "jobTitle": "Assistant cuisine",
+        "companyName": "Walibi",
+        "date": "Juillet 2023 - Août 2023",
+        "responsibilities": [
+          "Préparation et service de repas dans un restaurant très fréquenté.",
+          "Entretien de la propreté et respect des normes d'hygiène.",
+          "Développement de la rapidité, de l'organisation et de la capacité à travailler sous pression."
+        ]
+      },
+      {
+        "jobTitle": "Employé de rayon étudiant",
+        "companyName": "Delhaize Kraainem",
+        "date": "2021",
+        "responsibilities": [
+          "Réassort des rayons et organisation de la présentation des produits.",
+          "Contribution au maintien d'un magasin propre, ordonné et accueillant."
+        ]
+      },
+      {
+        "jobTitle": "Assistant commercial étudiant",
+        "companyName": "Oxfam",
+        "date": "2020 - 2021",
+        "responsibilities": [
+          "Promotion et vente des produits Oxfam à l'école.",
+          "Gestion des ventes et développement des compétences en communication et en relation client."
         ]
       }
     ],
-
-    "otherExperience": [
-      "Worked in customer-facing student jobs at Brico, Walibi, Delhaize, and Oxfam.",
-      "Developed strong teamwork and collaboration skills.",
-      "Improved communication and customer service abilities."
-    ],
-
-    "projects": [
-      {
-        "projectName": "Avanade Support Hub",
-        "date": "Feb 2025 - Jun 2025",
-        "image": "ash",
-        "description": "Developed a real-time chat platform connecting users with support agents, featuring secure duplex messaging, WebSocket-based updates, multi-agent management, and seamless integration with third-party websites.",
-        "technologies": "React, Next.js, TypeScript, C# .NET, Azure, Azure Communication Services, OAuth, REST"
-      },
-      {
-        "projectName": "Note Application",
-        "date": "2024",
-        "image": "noteApp",
-        "description": "Developed a note-taking application to help users organize their thoughts and ideas. This application is similar to the Microsoft OneNote application, allowing users to create, edit, and delete notes, as well as organize them into notebooks and sections without all the complex and extra functionalities that are not always needed by users.",
-        "technologies": "Angular 17, Bootstrap 5, Quill / ngx-quill, JSON Server for the local mock API",
-        "githubLink": "https://github.com/fax-spittah/Note-app"
-      }
-    ]
+    "education": {
+      "name": "Bachelor en Électronique-TIC - Spécialisation TIC",
+      "date": "2022 - 2025",
+      "universityName": "Thomas More University of Applied Sciences",
+      "description": ["Diplômé avec distinction cum laude."]
+    }
   }
 }
