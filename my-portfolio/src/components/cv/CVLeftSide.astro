@@ -10,9 +10,7 @@ const email = generalData.contactInformation.email;
 const linkedIn = generalData.contactInformation.linkedIn;
 const linkedInURL = generalData.contactInformation.linkedInUrl;
 const nationality = generalData.contactInformation.nationality;
-const programmingLanguages = cvData.cvLeftSide.skills.programmingLanguages;
-const frameworksAndLibraries = cvData.cvLeftSide.skills.frameworksAndLibraries;
-const toolsAndPlatforms = cvData.cvLeftSide.skills.toolsAndPlatforms;
+const practicalSkills = cvData.cvLeftSide.skills.practicalSkills;
 const softSkills = cvData.cvLeftSide.skills.softSkills;
 const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
 ---
@@ -24,7 +22,7 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
     <h2
       class="md:text-lg sm:text-base font-bold text-gray-900 dark:text-white print:text-gray-900"
     >
-      INFOS
+      CONTACT
     </h2>
     <hr class="print:text-gray-900" />
     <IconTextAlign iconName="home" text={location} section="contact" />
@@ -48,7 +46,7 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
     <h2
       class="md:text-lg sm:text-base font-bold text-gray-900 dark:text-white print:text-gray-900"
     >
-      COMPÉTENCES
+      SKILLS
     </h2>
     <hr class="print:text-gray-900" />
     <div class="flex flex-col gap-2">
@@ -57,22 +55,13 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
           class="md:text-base sm:text-sm text-gray-800 dark:text-gray-200 print:text-gray-800"
         >
            <i>Programming Languages</i> 
-      </div> -->
-        {
-          programmingLanguages?.map((language) => (
-            <TextAndLevelFormat
-              language={language.name}
-              level={language.proficiency}
-            />
-          ))
-        }
-      </div>
-      <!-- <div>
+
+      <div>
         <p
           class="md:text-base sm:text-sm text-gray-800 dark:text-gray-200 print:text-gray-800"
         > -->
-      <!-- <i>Frameworks & Libraries</i> -->
-      <!-- </p>
+        <!-- <i>Frameworks & Libraries</i> -->
+        <!-- </p>
         {
           frameworksAndLibraries?.map((framework) => (
             <TextAndLevelFormat
@@ -82,7 +71,7 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
           ))
         }
       </div> -->
-      <!-- <div>
+        <!-- <div>
         <p
           class="md:text-base sm:text-sm text-gray-800 dark:text-gray-200 print:text-gray-800"
         >
@@ -94,46 +83,63 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
           ))
         }
       </div> -->
-      <div>
-        <p
-          class="md:text-xl sm:text-base text-bold text-gray-800 dark:text-gray-200 print:text-gray-800"
-        >
-          <i>Soft skills</i>
-        </p>
-        <p class="text-sm text-gray-900 dark:text-gray-300 print:text-gray-900">
-          {softSkills.join(", ")}
-        </p>
-      </div>
-      <div>
-        <p
-          class="md:text-xl sm:text-base text-bold text-gray-800 dark:text-gray-200 print:text-gray-800"
-        >
-          <i>Langues</i>
-        </p>
-        {
-          spokenLanguages?.map((language) => (
-            <TextAndLevelFormat
-              language={language.name}
-              level={language.proficiency}
-            />
-          ))
-        }
+        <div>
+          <p
+            class="md:text-xl sm:text-base text-bold text-gray-800 dark:text-gray-200 print:text-gray-800"
+          >
+            <i>Soft skills</i>
+          </p>
+          <p
+            class="text-sm text-gray-900 dark:text-gray-300 print:text-gray-900"
+          >
+            {softSkills.join(", ")}
+          </p>
+        </div>
+        <br />
+        <div>
+          <p
+            class="md:text-xl sm:text-base text-bold text-gray-800 dark:text-gray-200 print:text-gray-800"
+          >
+            <i>Practical skills</i>
+          </p>
+          <p
+            class="text-sm text-gray-900 dark:text-gray-300 print:text-gray-900"
+          >
+            {practicalSkills.join(", ")}
+          </p>
+        </div>
+        <br />
+        <div>
+          <p
+            class="md:text-xl sm:text-base text-bold text-gray-800 dark:text-gray-200 print:text-gray-800"
+          >
+            <i>Langues</i>
+          </p>
+          {
+            spokenLanguages?.map((language) => (
+              <TextAndLevelFormat
+                language={language.name}
+                level={language.proficiency}
+              />
+            ))
+          }
+        </div>
       </div>
     </div>
+
+    <style>
+      @media print {
+        .border-r-1 {
+          border: 0px;
+        }
+
+        .left-side-container {
+          margin: 0;
+          width: 35%;
+          padding-top: 0;
+          max-width: 35%;
+        }
+      }
+    </style>
   </div>
-
-  <style>
-    @media print {
-      .border-r-1 {
-        border: 0px;
-      }
-
-      .left-side-container {
-        margin: 0;
-        width: 35%;
-        padding-top: 0;
-        max-width: 35%;
-      }
-    }
-  </style>
 </div>

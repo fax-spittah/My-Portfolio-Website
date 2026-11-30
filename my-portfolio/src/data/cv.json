@@ -1,42 +1,39 @@
 {
   "cvHeader": {
     "fullNameAllCaps": "EDISON NYINGCHUO KISEH",
-    "title": "Collaborateur en magasin | Réassort, caisse et service client",
-    "shortDescription": "Candidat motivé, dynamique et polyvalent, avec une expérience dans le commerce de détail chez Brico et Delhaize. Compétent en service client, encaissement, réassort et mise en rayon. Fiable, organisé et doté d'un bon esprit d'équipe, je m'adapte facilement aux environnements dynamiques."
+    "title": "Demi Chef de Rang | Food & Beverage Service",
+    "shortDescription": "Motivated, dynamic and versatile professional with experience in customer service, retail operations and hospitality. Experienced in assisting customers, handling transactions and working in fast-paced environments, including restaurant operations at Walibi. Reliable, organised and approachable, with strong communication skills and a genuine commitment to providing excellent guest service."
   },
   "cvLeftSide": {
     "skills": {
       "softSkills": [
-        "Orientation client",
-        "Travail d'équipe",
+        "Customer-oriented",
+        "Teamwork",
         "Communication",
-        "Dynamisme",
-        "Adaptabilité",
-        "Souriant et amical"
+        "Adaptability",
+        "Reliability",
+        "Positive attitude"
       ],
       "practicalSkills": [
-        "Accueil et assistance des clients",
-        "Conseil et orientation des clients",
-        "Encaissement et gestion des paiements",
-        "Réassort des rayons",
-        "Mise en rayon et présentation des produits",
-        "Rangement et organisation du magasin",
-        "Gestion des ventes",
-        "Respect des règles d'hygiène et de propreté",
-        "Travail en équipe pendant les périodes de forte affluence"
+        "Guest reception and service",
+        "Food preparation and service assistance",
+        "Cash handling and payments",
+        "Hygiene and cleanliness standards",
+        "Organisation and attention to detail",
+        "Working in fast-paced environments"
       ],
       "spokenLanguages": [
         {
-          "name": "Anglais",
-          "proficiency": "Natif"
+          "name": "English",
+          "proficiency": "Native"
         },
         {
-          "name": "Français",
-          "proficiency": "Bilingue (C2)"
+          "name": "French",
+          "proficiency": "Bilingual (C2)"
         },
         {
-          "name": "Néerlandais",
-          "proficiency": "Élémentaire (B1)"
+          "name": "Dutch",
+          "proficiency": "Intermediate (B1)"
         }
       ]
     }
@@ -44,50 +41,51 @@
   "cvMainSide": {
     "professionalExperience": [
       {
-        "jobTitle": "Étudiant caissier, puis employé sous CDD",
+        "jobTitle": "Cashier & Store Assistant",
         "companyName": "Brico",
-        "date": "Juillet 2025 - Octobre 2026",
+        "date": "July 2025 - October 2026",
         "responsibilities": [
-          "Début en contrat étudiant, puis passage en CDD après deux mois.",
-          "Accueil, conseil et assistance des clients dans le magasin.",
-          "Encaissement des achats et gestion des paiements en espèces et par carte.",
-          "Contribution à la satisfaction des clients grâce à un service accueillant et efficace."
+          "Initially hired under a student employment contract before transitioning to a fixed-term employment contract after two months.",
+          "Welcomed, assisted and advised customers throughout their shopping experience.",
+          "Processed customer transactions and handled cash and card payments accurately."
         ]
       },
       {
-        "jobTitle": "Assistant cuisine",
+        "jobTitle": "Kitchen Assistant",
         "companyName": "Walibi",
-        "date": "Juillet 2023 - Août 2023",
+        "date": "July 2023 - August 2023",
         "responsibilities": [
-          "Préparation et service de repas dans un restaurant très fréquenté.",
-          "Entretien de la propreté et respect des normes d'hygiène.",
-          "Développement de la rapidité, de l'organisation et de la capacité à travailler sous pression."
+          "Assisted with food preparation and meal service in a busy restaurant environment.",
+          "Helped maintain cleanliness and organisation of the kitchen and working areas.",
+          "Developed the ability to work efficiently under pressure while maintaining a high standard of service."
         ]
       },
       {
-        "jobTitle": "Employé de rayon étudiant",
+        "jobTitle": "Student Shelf Replenishment Assistant",
         "companyName": "Delhaize Kraainem",
         "date": "2021",
         "responsibilities": [
-          "Réassort des rayons et organisation de la présentation des produits.",
-          "Contribution au maintien d'un magasin propre, ordonné et accueillant."
+          "Replenished shelves and ensured products were properly displayed.",
+          "Maintained a clean, organised and welcoming store environment.",
+          "Assisted in ensuring product availability and presentation."
         ]
       },
       {
-        "jobTitle": "Assistant commercial étudiant",
+        "jobTitle": "Student Sales Assistant",
         "companyName": "Oxfam",
         "date": "2020 - 2021",
         "responsibilities": [
-          "Promotion et vente des produits Oxfam à l'école.",
-          "Gestion des ventes et développement des compétences en communication et en relation client."
+          "Promoted and sold Oxfam products at school.",
+          "Managed sales and interacted with customers.",
+          "Developed communication, sales and customer relationship skills."
         ]
       }
     ],
     "education": {
-      "name": "Bachelor en Électronique-TIC - Spécialisation TIC",
+      "name": "Bachelor's Degree in Electronics and ICT",
       "date": "2022 - 2025",
       "universityName": "Thomas More University of Applied Sciences",
-      "description": ["Diplômé avec distinction cum laude."]
+      "description": ["Graduated with distinction (Cum Laude)."]
     }
   }
 }
