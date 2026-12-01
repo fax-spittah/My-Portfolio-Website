@@ -3,6 +3,7 @@ import IconTextAlign from "./IconTextAlign.astro";
 import TextAndLevelFormat from "./TextAndLevelFormat.astro";
 import cvData from "../../data/cv.json";
 import generalData from "../../data/general.json";
+import CVItem from "./CVItem.astro";
 
 const location = generalData.contactInformation.location;
 const phone = generalData.contactInformation.phone;
@@ -13,6 +14,7 @@ const nationality = generalData.contactInformation.nationality;
 const practicalSkills = cvData.cvLeftSide.skills.practicalSkills;
 const softSkills = cvData.cvLeftSide.skills.softSkills;
 const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
+const education = cvData.cvMainSide.education;
 ---
 
 <div
@@ -22,7 +24,7 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
     <h2
       class="md:text-lg sm:text-base font-bold text-gray-900 dark:text-white print:text-gray-900"
     >
-      CONTACT
+      INFOS
     </h2>
     <hr class="print:text-gray-900" />
     <IconTextAlign iconName="home" text={location} section="contact" />
@@ -43,10 +45,22 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
   </div>
 
   <div>
+    <IconTextAlign iconName="graduate-cap" text="EDUCATION" section="title" />
+
+    <hr class="print:text-gray-900" />
+    <CVItem
+      name={education.name}
+      date={education.date}
+      universityName={education.universityName}
+      description={education.description}
+    />
+  </div>
+
+  <div>
     <h2
       class="md:text-lg sm:text-base font-bold text-gray-900 dark:text-white print:text-gray-900"
     >
-      SKILLS
+      COMPETENCES
     </h2>
     <hr class="print:text-gray-900" />
     <div class="flex flex-col gap-2">
@@ -96,7 +110,7 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
           </p>
         </div>
         <br />
-        <div>
+        <!-- <div>
           <p
             class="md:text-xl sm:text-base text-bold text-gray-800 dark:text-gray-200 print:text-gray-800"
           >
@@ -107,8 +121,8 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
           >
             {practicalSkills.join(", ")}
           </p>
-        </div>
-        <br />
+        </div> -->
+        <!-- <br /> -->
         <div>
           <p
             class="md:text-xl sm:text-base text-bold text-gray-800 dark:text-gray-200 print:text-gray-800"

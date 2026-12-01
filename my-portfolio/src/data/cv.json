@@ -1,39 +1,42 @@
 {
   "cvHeader": {
     "fullNameAllCaps": "EDISON NYINGCHUO KISEH",
-    "title": "Demi Chef de Rang | Food & Beverage Service",
-    "shortDescription": "Motivated, dynamic and versatile professional with experience in customer service, retail operations and hospitality. Experienced in assisting customers, handling transactions and working in fast-paced environments, including restaurant operations at Walibi. Reliable, organised and approachable, with strong communication skills and a genuine commitment to providing excellent guest service."
+    "title": "Employé polyvalent | Vente, caisse et service client",
+    "shortDescription": "Diplômé de l’enseignement supérieur et doté d’une expérience dans la vente, la caisse et la restauration, je suis une personne dynamique, polyvalente et orientée vers le service client. À l’aise dans les environnements où le rythme est soutenu, je sais accueillir et conseiller les clients, effectuer des transactions, assurer le réassort et maintenir un espace de travail propre et organisé. Sérieux, fiable et motivé, je m’adapte facilement aux différentes tâches et apprécie le travail en équipe."
   },
   "cvLeftSide": {
     "skills": {
       "softSkills": [
-        "Customer-oriented",
-        "Teamwork",
-        "Communication",
-        "Adaptability",
-        "Reliability",
-        "Positive attitude"
+        "Sens du service client",
+        "Esprit d’équipe",
+        "Bonne communication",
+        "Polyvalence et adaptabilité",
+        "Fiabilité et ponctualité",
+        "Attitude positive",
+        "Sens des responsabilités"
       ],
       "practicalSkills": [
-        "Guest reception and service",
-        "Food preparation and service assistance",
-        "Cash handling and payments",
-        "Hygiene and cleanliness standards",
-        "Organisation and attention to detail",
-        "Working in fast-paced environments"
+        "Accueil et assistance à la clientèle",
+        "Encaissement et gestion des paiements",
+        "Réassort et mise en rayon",
+        "Présentation et rangement des produits",
+        "Maintien de la propreté et de l'ordre",
+        "Respect des règles d'hygiène et de sécurité",
+        "Assistance en préparation et service alimentaire",
+        "Travail efficace en période de forte affluence"
       ],
       "spokenLanguages": [
         {
-          "name": "English",
-          "proficiency": "Native"
+          "name": "Anglais",
+          "proficiency": "Langue maternelle"
         },
         {
-          "name": "French",
-          "proficiency": "Bilingual (C2)"
+          "name": "Français",
+          "proficiency": "Bilingue (C2)"
         },
         {
-          "name": "Dutch",
-          "proficiency": "Intermediate (B1)"
+          "name": "Néerlandais",
+          "proficiency": "Intermédiaire (B1)"
         }
       ]
     }
@@ -41,51 +44,52 @@
   "cvMainSide": {
     "professionalExperience": [
       {
-        "jobTitle": "Cashier & Store Assistant",
+        "jobTitle": "Caissier et employé de magasin",
         "companyName": "Brico",
-        "date": "July 2025 - October 2026",
+        "date": "Juillet 2025 - Octobre 2026",
         "responsibilities": [
-          "Initially hired under a student employment contract before transitioning to a fixed-term employment contract after two months.",
-          "Welcomed, assisted and advised customers throughout their shopping experience.",
-          "Processed customer transactions and handled cash and card payments accurately."
+          "Accueillir, accompagner et conseiller les clients tout au long de leur expérience en magasin.",
+          "Effectuer les opérations de caisse et gérer les paiements en espèces et par carte avec précision.",
+          "Veiller à la satisfaction des clients et contribuer au bon fonctionnement du magasin.",
+          "Initialement engagé sous contrat étudiant, puis passé sous contrat à durée déterminée après deux mois."
         ]
       },
       {
-        "jobTitle": "Kitchen Assistant",
+        "jobTitle": "Aide de cuisine",
         "companyName": "Walibi",
-        "date": "July 2023 - August 2023",
+        "date": "Juillet 2023 - Août 2023",
         "responsibilities": [
-          "Assisted with food preparation and meal service in a busy restaurant environment.",
-          "Helped maintain cleanliness and organisation of the kitchen and working areas.",
-          "Developed the ability to work efficiently under pressure while maintaining a high standard of service."
+          "Participer à la préparation des aliments et au service des repas dans un restaurant fréquenté.",
+          "Veiller à la propreté et à l'organisation de la cuisine et des espaces de travail.",
+          "Travailler efficacement pendant les périodes de forte affluence tout en respectant les règles d'hygiène."
         ]
       },
       {
-        "jobTitle": "Student Shelf Replenishment Assistant",
+        "jobTitle": "Employé étudiant - Réassort",
         "companyName": "Delhaize Kraainem",
         "date": "2021",
         "responsibilities": [
-          "Replenished shelves and ensured products were properly displayed.",
-          "Maintained a clean, organised and welcoming store environment.",
-          "Assisted in ensuring product availability and presentation."
+          "Réapprovisionner les rayons et assurer une présentation soignée des produits.",
+          "Maintenir les espaces de vente propres, rangés et accueillants.",
+          "Veiller à la disponibilité des produits en rayon."
         ]
       },
       {
-        "jobTitle": "Student Sales Assistant",
+        "jobTitle": "Employé étudiant - Vente",
         "companyName": "Oxfam",
         "date": "2020 - 2021",
         "responsibilities": [
-          "Promoted and sold Oxfam products at school.",
-          "Managed sales and interacted with customers.",
-          "Developed communication, sales and customer relationship skills."
+          "Présenter et vendre les produits Oxfam dans le cadre d'activités scolaires.",
+          "Gérer les ventes et accueillir les clients.",
+          "Développer des compétences en communication, vente et relation client."
         ]
       }
     ],
     "education": {
-      "name": "Bachelor's Degree in Electronics and ICT",
+      "name": "Bachelier en Électronique-ICT",
       "date": "2022 - 2025",
       "universityName": "Thomas More University of Applied Sciences",
-      "description": ["Graduated with distinction (Cum Laude)."]
+      "description": ["Diplômé avec distinction (Cum Laude)."]
     }
   }
 }
