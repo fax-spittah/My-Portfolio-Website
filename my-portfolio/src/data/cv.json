@@ -1,109 +1,185 @@
 {
   "cvHeader": {
     "fullNameAllCaps": "EDISON NYINGCHUO KISEH",
-    "title": "Full Stack Developer",
-    "shortDescription": "Junior Full Stack Developer with hands-on experience building production-ready web applications using React, Angular, TypeScript, and C# .NET. Completed a full-stack internship at Avanade, working on a real-time Azure-hosted support platform. Proficient in Front and Back-end development, Agile teamwork, and cleancode practices. Actively seeking a graduate/junior software engineering role with opportunities for growth and learning."
+    "title": "Junior Data Analyst | Python, SQL & Excel",
+    "shortDescription": "Electronics-ICT graduate (Cum Laude) with a strong technical foundation in Python, SQL, Excel and database management. Experienced in working with structured data, understanding requirements and solving technical problems through software projects. Brings analytical thinking, attention to detail and the ability to translate complex requirements into practical solutions. Seeking an entry-level Data Analyst opportunity to apply technical skills to data preparation, analysis and business decision support."
   },
-
   "cvLeftSide": {
     "skills": {
+      "technicalSkills": [
+        "Microsoft Excel (comfortable)",
+        "Python Programming",
+        "SQL",
+        "Database Management",
+        "Data Modelling",
+        "REST API Integration",
+        "Git and GitHub"
+      ],
       "programmingLanguages": [
-        { "name": "C", "proficiency": "Intermediate" },
-        { "name": "C++", "proficiency": "Intermediate" },
-        { "name": "C#", "proficiency": "Advanced" },
-        { "name": "Python", "proficiency": "Advanced" },
-        { "name": "HTML/CSS", "proficiency": "Advanced" },
-        { "name": "SQL", "proficiency": "Advanced" },
-        { "name": "PHP", "proficiency": "Intermediate" },
-        { "name": "JavaScript", "proficiency": "Intermediate" },
-        { "name": "TypeScript", "proficiency": "Advanced" },
-        { "name": "Kotlin", "proficiency": "Intermediate" },
-        { "name": "XML (XSD, XSLT, DTD)", "proficiency": "Intermediate" }
+        {
+          "name": "Python",
+          "proficiency": "Advanced"
+        },
+        {
+          "name": "SQL",
+          "proficiency": "Advanced"
+        },
+        {
+          "name": "C#",
+          "proficiency": "Advanced"
+        },
+        {
+          "name": "JavaScript",
+          "proficiency": "Intermediate"
+        },
+        {
+          "name": "TypeScript",
+          "proficiency": "Advanced"
+        },
+        {
+          "name": "C",
+          "proficiency": "Intermediate"
+        },
+        {
+          "name": "C++",
+          "proficiency": "Intermediate"
+        },
+        {
+          "name": "PHP",
+          "proficiency": "Intermediate"
+        }
       ],
-
       "frameworksAndLibraries": [
-        { "name": ".NET, WPF, MAUI", "proficiency": "Advanced" },
-        { "name": "React", "proficiency": "Advanced" },
-        { "name": "Angular", "proficiency": "Advanced" },
-        { "name": "Laravel", "proficiency": "Beginner" },
-        { "name": "Astro.js", "proficiency": "Intermediate" },
-        { "name": "Next.js", "proficiency": "Intermediate" },
-        { "name": "Tailwind CSS", "proficiency": "Intermediate" },
-        { "name": "JQuery", "proficiency": "Intermediate" },
-        { "name": "Ionic", "proficiency": "Intermediate" },
-        { "name": "Electron", "proficiency": "Intermediate" }
+        {
+          "name": ".NET",
+          "proficiency": "Advanced"
+        },
+        {
+          "name": "React",
+          "proficiency": "Advanced"
+        },
+        {
+          "name": "Angular",
+          "proficiency": "Advanced"
+        }
       ],
-
       "toolsAndPlatforms": [
-        { "name": "Git", "proficiency": "Advanced" },
-        { "name": "GitHub", "proficiency": "Advanced" },
-        { "name": "Docker", "proficiency": "Intermediate" },
-        { "name": "Azure", "proficiency": "Beginner" },
-        { "name": "Linux", "proficiency": "Intermediate" }
+        {
+          "name": "Microsoft Excel",
+          "proficiency": "Comfortable"
+        },
+        {
+          "name": "Git",
+          "proficiency": "Advanced"
+        },
+        {
+          "name": "GitHub",
+          "proficiency": "Advanced"
+        },
+        {
+          "name": "Docker",
+          "proficiency": "Intermediate"
+        },
+        {
+          "name": "Azure",
+          "proficiency": "Beginner"
+        },
+        {
+          "name": "Linux",
+          "proficiency": "Intermediate"
+        }
       ],
-
       "softSkills": [
-        "Teamwork",
-        "Good Communication",
+        "Analytical Thinking",
+        "Critical Thinking",
         "Problem-solving",
+        "Attention to Detail",
+        "Communication",
+        "Teamwork and Collaboration",
         "Adaptability",
-        "Cool-headed"
+        "Time Management"
       ],
-
       "spokenLanguages": [
-        { "name": "Kom (Dialect)", "proficiency": "Native" },
-        { "name": "English", "proficiency": "Native" },
-        { "name": "French", "proficiency": "Bilingual (C2)" },
-        { "name": "Dutch", "proficiency": "Intermediate (B1)" }
+        {
+          "name": "Kom (Dialect)",
+          "proficiency": "Native"
+        },
+        {
+          "name": "English",
+          "proficiency": "Native"
+        },
+        {
+          "name": "French",
+          "proficiency": "Bilingual (C2)"
+        },
+        {
+          "name": "Dutch",
+          "proficiency": "Intermediate (B1)"
+        }
+      ],
+      "dataAnalysisSkills": [
+        "Analytical Thinking",
+        "Structured Data Handling",
+        "SQL Querying",
+        "Database Management",
+        "Problem Analysis",
+        "Requirements Understanding",
+        "Technical Documentation",
+        "Attention to Detail"
       ]
     }
   },
-
   "cvMainSide": {
     "education": {
       "name": "Bachelor's in Electronics-ICT - Major ICT",
       "date": "2022 - 2025",
       "universityName": "Thomas More University of Applied Sciences",
       "description": [
-        "Graduated with a cum laude (GPA: 3.7) distinction.",
-        "Honors: Received the Willy Asselman award for the best bachelor thesis of Electronics-ICT."
+        "Graduated Cum Laude with a GPA of 3.7.",
+        "Received the Willy Asselman Award for Best Bachelor's Thesis in Electronics-ICT.",
+        "Developed a technical foundation in programming, databases, cybersecurity, computer networks and hardware.",
+        "Specialised in Application Development, gaining experience with Python, SQL, databases, structured data and software systems."
       ]
     },
-
     "professionalExperience": [
       {
         "jobTitle": "Full Stack Developer Intern",
         "companyName": "Avanade",
         "date": "Feb 2025 - Jun 2025",
         "responsibilities": [
-          "Developed a real-time support chat platform with React & Next.js for the frontend, and C# .NET for the backend, hosted on Azure.",
-          "Integrated Azure Communication Services to enable duplex messaging and multi-agent support.",
-          "Collaborated in Agile teams, improving sprint delivery efficiency.",
-          "Developed a resuable component library using Rollup.js to encourage code reusability across the different parts of the system."
+          "Contributed to a real-world support platform, helping translate functional requirements into working technical features.",
+          "Worked with backend services, REST APIs and structured application data as part of an integrated software solution.",
+          "Investigated technical issues and collaborated with an Agile team to refine and improve application functionality.",
+          "Integrated Azure Communication Services and supported workflows involving customer and agent interactions."
         ]
       }
     ],
-
     "otherExperience": [
-      "Worked in customer-facing student jobs at Brico, Walibi, Delhaize, and Oxfam.",
-      "Developed strong teamwork and collaboration skills.",
-      "Improved communication and customer service abilities."
+      {
+        "jobTitle": "Customer Service, Retail & Operations",
+        "companyName": "Oxfam, Brico, Walibi & Delhaize",
+        "date": "2020 - 2026",
+        "responsibilities": [
+          "Developed communication, teamwork and problem-solving skills across customer-facing and operational environments.",
+          "Demonstrated attention to detail, numerical accuracy and organisation when handling transactions, managing stock and supporting daily operations.",
+          "Adapted to fast-paced working environments, prioritised tasks and collaborated effectively with colleagues."
+        ]
+      }
     ],
-
     "projects": [
       {
         "projectName": "Avanade Support Hub",
         "date": "Feb 2025 - Jun 2025",
         "image": "ash",
-        "description": "Developed a real-time chat platform connecting users with support agents, featuring secure duplex messaging, WebSocket-based updates, multi-agent management, and seamless integration with third-party websites.",
+        "description": "Contributed to a real-time support platform connecting users with support agents. Worked across application components and integrations, with exposure to structured application data, backend services and workflows involving customer-support interactions.",
         "technologies": "React, Next.js, TypeScript, C# .NET, Azure, Azure Communication Services, OAuth, REST"
       },
       {
-        "projectName": "Note Application",
+        "projectName": "Expense Tracker Application",
         "date": "2024",
         "image": "noteApp",
-        "description": "Developed a note-taking application to help users organize their thoughts and ideas. This application is similar to the Microsoft OneNote application, allowing users to create, edit, and delete notes, as well as organize them into notebooks and sections without all the complex and extra functionalities that are not always needed by users.",
-        "technologies": "Angular 17, Bootstrap 5, Quill / ngx-quill, JSON Server for the local mock API",
+        "description": "Created a cross-platform expense tracker application that allows users to manage their finances by adding, editing and deleting expenses. Implemented a user-friendly interface with real-time updates and data persistence along with charts to visualise spending patterns.",
+        "technologies": "Angular 17, Ionic, TypeScript, Canvas API",
         "githubLink": "https://github.com/fax-spittah/Note-app"
       }
     ]

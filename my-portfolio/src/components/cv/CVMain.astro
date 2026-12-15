@@ -49,13 +49,13 @@ const otherExperiences = cvData.cvMainSide.otherExperience;
           Other Work Experience
         </p>
         <p class="text-sm text-gray-700 dark:text-gray-300 print:text-gray-700">
-          <i>Student Jobs</i>
+          <i>{otherExperiences[0].companyName}</i>
         </p>
 
         <ul
           class="list-disc ml-5 text-sm text-gray-900 dark:text-white print:text-gray-900"
         >
-          {otherExperiences.map((job) => <li>{job}</li>)}
+          {otherExperiences[0].responsibilities.map((job) => <li>{job}</li>)}
         </ul>
       </div>
       <div>
