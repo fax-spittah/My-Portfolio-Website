@@ -1,18 +1,23 @@
 {
   "cvHeader": {
     "fullNameAllCaps": "EDISON NYINGCHUO KISEH",
-    "title": "Junior Data Analyst | Python, SQL & Excel",
-    "shortDescription": "Electronics-ICT graduate (Cum Laude) with a strong technical foundation in Python, SQL, Excel and database management. Experienced in working with structured data, understanding requirements and solving technical problems through software projects. Brings analytical thinking, attention to detail and the ability to translate complex requirements into practical solutions. Seeking an entry-level Data Analyst opportunity to apply technical skills to data preparation, analysis and business decision support."
+    "title": "Junior Data Engineer | Python, SQL & Azure",
+    "shortDescription": "Electronics-ICT graduate (Cum Laude) with a strong technical foundation in Python, SQL, database management and software development. Experienced in working with structured application data, backend services, REST APIs and Azure through software development projects and an internship at Avanade. Familiar with data quality checks, validation, testing and data modelling, with strong analytical and problem-solving skills. Motivated to develop reliable data solutions, build data engineering expertise and support analytics, financial risk management and AI applications."
   },
   "cvLeftSide": {
     "skills": {
       "technicalSkills": [
-        "Microsoft Excel (comfortable)",
         "Python Programming",
-        "SQL",
+        "SQL and Relational Databases",
         "Database Management",
         "Data Modelling",
+        "Data Quality Checks",
+        "Data Validation",
+        "Software Testing",
+        "Data Preparation",
         "REST API Integration",
+        "Backend Development",
+        "Azure Cloud Platform",
         "Git and GitHub"
       ],
       "programmingLanguages": [
@@ -69,6 +74,10 @@
           "proficiency": "Comfortable"
         },
         {
+          "name": "Azure",
+          "proficiency": "Project Experience"
+        },
+        {
           "name": "Git",
           "proficiency": "Advanced"
         },
@@ -79,10 +88,6 @@
         {
           "name": "Docker",
           "proficiency": "Intermediate"
-        },
-        {
-          "name": "Azure",
-          "proficiency": "Beginner"
         },
         {
           "name": "Linux",
@@ -97,7 +102,8 @@
         "Communication",
         "Teamwork and Collaboration",
         "Adaptability",
-        "Time Management"
+        "Time Management",
+        "Continuous Learning"
       ],
       "spokenLanguages": [
         {
@@ -118,12 +124,15 @@
         }
       ],
       "dataAnalysisSkills": [
-        "Analytical Thinking",
+        "Data Quality Checks",
+        "Data Validation",
+        "Software Testing",
         "Structured Data Handling",
+        "Data Preparation",
         "SQL Querying",
         "Database Management",
+        "Data Modelling",
         "Problem Analysis",
-        "Requirements Understanding",
         "Technical Documentation",
         "Attention to Detail"
       ]
@@ -138,7 +147,7 @@
         "Graduated Cum Laude with a GPA of 3.7.",
         "Received the Willy Asselman Award for Best Bachelor's Thesis in Electronics-ICT.",
         "Developed a technical foundation in programming, databases, cybersecurity, computer networks and hardware.",
-        "Specialised in Application Development, gaining experience with Python, SQL, databases, structured data and software systems."
+        "Specialised in Application Development, gaining experience with Python, SQL, database management, data modelling and software systems."
       ]
     },
     "professionalExperience": [
@@ -147,10 +156,12 @@
         "companyName": "Avanade",
         "date": "Feb 2025 - Jun 2025",
         "responsibilities": [
-          "Contributed to a real-world support platform, helping translate functional requirements into working technical features.",
-          "Worked with backend services, REST APIs and structured application data as part of an integrated software solution.",
-          "Investigated technical issues and collaborated with an Agile team to refine and improve application functionality.",
-          "Integrated Azure Communication Services and supported workflows involving customer and agent interactions."
+          "Contributed to the development of a real-world support platform, translating functional requirements into working technical features.",
+          "Worked with backend services, REST APIs, Azure SQL Database and structured application data within an integrated cloud-based solution.",
+          "Worked with Azure App Service, Azure Storage and Azure Communication Services to support application functionality and integrations.",
+          "Developed and executed automated unit and integration tests to verify application components, validate functionality and identify potential issues.",
+          "Investigated technical issues, supported application quality and collaborated with an Agile team to improve system reliability.",
+          "Worked with application workflows involving customer and agent interactions, gaining experience with cloud services, databases and system integrations."
         ]
       }
     ],
@@ -171,14 +182,14 @@
         "projectName": "Avanade Support Hub",
         "date": "Feb 2025 - Jun 2025",
         "image": "ash",
-        "description": "Contributed to a real-time support platform connecting users with support agents. Worked across application components and integrations, with exposure to structured application data, backend services and workflows involving customer-support interactions.",
-        "technologies": "React, Next.js, TypeScript, C# .NET, Azure, Azure Communication Services, OAuth, REST"
+        "description": "Contributed to a real-time support platform connecting users with support agents. Worked across frontend and backend components, REST API integrations and Azure cloud services, including Azure App Service, Azure SQL Database, Azure Storage and Azure Communication Services. Developed and executed automated unit and integration tests to verify functionality and improve application reliability.",
+        "technologies": "React, Next.js, TypeScript, C# .NET, Azure App Service, Azure SQL Database, Azure Storage, Azure Communication Services, OAuth, REST, Automated Testing"
       },
       {
         "projectName": "Expense Tracker Application",
         "date": "2024",
         "image": "noteApp",
-        "description": "Created a cross-platform expense tracker application that allows users to manage their finances by adding, editing and deleting expenses. Implemented a user-friendly interface with real-time updates and data persistence along with charts to visualise spending patterns.",
+        "description": "Developed a cross-platform expense tracker application that allows users to manage financial records by adding, editing and deleting expenses. Implemented data persistence and real-time updates, and created charts to visualise spending patterns. Applied structured data handling and developed functionality for managing financial information.",
         "technologies": "Angular 17, Ionic, TypeScript, Canvas API",
         "githubLink": "https://github.com/fax-spittah/Note-app"
       }

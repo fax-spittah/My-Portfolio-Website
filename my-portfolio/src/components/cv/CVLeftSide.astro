@@ -15,6 +15,7 @@ const frameworksAndLibraries = cvData.cvLeftSide.skills.frameworksAndLibraries;
 const toolsAndPlatforms = cvData.cvLeftSide.skills.toolsAndPlatforms;
 const softSkills = cvData.cvLeftSide.skills.softSkills;
 const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
+const technicalSkills = cvData.cvLeftSide.skills.technicalSkills;
 ---
 
 <div
@@ -93,6 +94,16 @@ const spokenLanguages = cvData.cvLeftSide.skills.spokenLanguages;
             <TextAndLevelFormat language={tool.name} level={tool.proficiency} />
           ))
         }
+      </div>
+      <div>
+        <p
+          class="md:text-base sm:text-sm text-gray-800 dark:text-gray-200 print:text-gray-800"
+        >
+          <i>Technical skills</i>
+        </p>
+        <p class="text-sm text-gray-900 dark:text-gray-300 print:text-gray-900">
+          {technicalSkills.join(", ")}
+        </p>
       </div>
       <div>
         <p
